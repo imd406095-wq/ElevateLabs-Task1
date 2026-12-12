@@ -16,6 +16,8 @@ A responsive landing page created for the Web Development Internship Task 1.
 
 <img width="1535" height="862" alt="Screenshot 2026-12-12 222840" src="https://github.com/user-attachments/assets/a18de7aa-cdd1-452b-a99d-57438dcf8e01" />
 
+<img width="1535" height="862" alt="Screenshot 2026-12-12 222900" src="https://github.com/user-attachments/assets/c142dec1-64ed-4173-b309-1f7795afc45c" />
+
 <img width="1535" height="823" alt="Screenshot 2026-12-12 222632" src="https://github.com/user-attachments/assets/4500b249-5b7d-42ab-a7bf-4731d6aa5c5a" />
 
 <img width="1535" height="752" alt="Screenshot 2026-12-12 222622" src="https://github.com/user-attachments/assets/4e8831db-978f-406d-a7f6-d6d784a1c0ed" />
