@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Elevate Responsive Landing Page
 
 A responsive landing page created for the Web Development Internship Task 1.
@@ -14,3 +15,6 @@ A responsive landing page created for the Web Development Internship Task 1.
 
 ## Projects screenshorts
 
+=======
+# ElevateLabs-Task1
+>>>>>>> 265306070966b00e5d777a5de42e94f106be5d35
